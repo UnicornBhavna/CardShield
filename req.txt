@@ -1,0 +1,14 @@
+numpy
+pandas
+seaborn
+plotly
+matplotlib
+scikit-learn
+catboost
+xgboost
+lightgbm
+tensorflow
+keras
+shap
+ipykernel
+imbalanced-learn
